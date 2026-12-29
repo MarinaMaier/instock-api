@@ -1,3 +1,4 @@
+require("dotenv").config(); // must run before process.env is read below
 const express = require("express");
 const cors = require("cors");
 const app = express();
