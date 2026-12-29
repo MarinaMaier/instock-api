@@ -4,9 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "install": "npm install",
     "start": "node index.js",
-    "dev": "node --watch server.js",
+    "dev": "node --watch index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
@@ -16,7 +15,6 @@
     "cors": "^2.8.5",
     "dotenv": "^16.5.0",
     "express": "^4.18.3",
-    "fs": "^0.0.1-security",
     "knex": "^3.1.0",
     "mysql": "^2.18.1"
   }
